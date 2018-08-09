@@ -1,4 +1,5 @@
 Welcome to the inOS wiki!
+![inOS](https://github.com/inspursoft/inOS/blob/master/docs/img/inOS_logo.png)
 
 # Inspur inOS Project
 
